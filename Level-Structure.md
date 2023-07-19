@@ -17,4 +17,4 @@ Each stage contains 1-6 enemies to fight. Enemies are just regular units. Once a
 
 ![A stage featuring a Redcap and a Squirty unit](https://github.com/aMytho/brave-frontier-godot/assets/58316242/56636f52-150b-4d31-b271-ac1c44bd5a7c)
 
-This information is important for creating [Custom Levels]()
+This information is important for creating [Custom Levels](https://github.com/aMytho/brave-frontier-godot/wiki/Custom-Levels)
