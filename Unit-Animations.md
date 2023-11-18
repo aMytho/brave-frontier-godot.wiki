@@ -137,6 +137,8 @@ There are a few areas that may cause errors. First, ensure that the unit has a s
 
 ### Animation Equipment
 
+> You may need a reference to the real animations. This [Youtube Playlist](https://www.youtube.com/playlist?list=PLsnvewLtPGlMPw6yLtfaq-5pD6LRCO-Ib) has nearly all of the base game content. If you want to see a specific animation, use the [Brave Frontier Library](https://www.bravefrontier.jp/library/bf1/bf1_list.php). It has many of required resources.
+
 Our animations work in their current state, but the fire charge up and fire blast are not showing. They are not "part of" the unit, but they still need to be added. We call these frames "Equipment". There are 3 types of equipment:
 
 - Idle Equipment: Only shows during Idle
