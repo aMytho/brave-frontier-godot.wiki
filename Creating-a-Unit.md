@@ -96,4 +96,4 @@ Add these files to the folder for the unit. Drag the Battle, Full, and Thumbnail
 
 > Have you saved recently? CTRL+S is always a good idea!
 
-We will continue unit creation in our Animation Tutorial. The unit will not load until these are complete. 
+We will continue unit creation in our [Animation Tutorial](https://github.com/aMytho/brave-frontier-godot/wiki/Unit-Animations). The unit will not load until these are complete. 
