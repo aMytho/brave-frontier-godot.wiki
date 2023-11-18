@@ -39,7 +39,11 @@ Burny ends up with the following Atlas Textures:
 
 ![image](https://github.com/aMytho/brave-frontier-godot/assets/58316242/00613707-9246-4cb9-b531-c602e719e8f6)
 
+By default, the animation version is 1. You don't need to set it on the unit.
+
 ## Version 2
+
+> If you decide to use this version, you **must** set `Animation Version` to 2 on the unit resource!
 
 Version 2 is more complicated, but allows for full customization. Instead of using an Atlas Texture, we will use a third party program to export frames as individual files. My personal favorite program for this is [Pixelorama](https://orama-interactive.itch.io/pixelorama). It is free and open source, as well as built with the Godot Engine! You can use any image editor including Photoshop, Gimp, and others. The only requirement is that you can export each file as a transparent PNG.
 
@@ -133,7 +137,7 @@ You should see your unit and the empty scene. You should be able to attack. Once
 
 ![image](https://github.com/aMytho/brave-frontier-godot/assets/58316242/ff8167a0-6364-4de2-8732-f04ee95460a8)
 
-There are a few areas that may cause errors. First, ensure that the unit has a sprite sheet (Don't forget to save!). Second, ensure that the sprite sheet has the required animations. They have to be spelled right (including capitalization). Thirdly, check that the attack animation doesn't loop, the Idle loops, and the Wait animation loops. Wait should have 1 FPS, but the others may vary.
+There are a few areas that may cause errors. First, ensure that the unit has a sprite sheet (Don't forget to save!). Second, ensure that the sprite sheet has the required animations. They have to be spelled right (including capitalization). Thirdly, check that the attack animation doesn't loop, the Idle loops, and the Wait animation loops. Wait should have 1 FPS, but the others may vary. Finally, check that you **set the correct animation version on the unit**. If you used version 2, it must be set manually!
 
 ### Animation Equipment
 
