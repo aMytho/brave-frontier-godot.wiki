@@ -37,8 +37,8 @@ Every field needs to be filled in for the zone to load properly. Failing to do s
 - - Is Visible: Check this box so it will appear in the level selector.
 - Assets
 - - BG: This is the background of the stage. You can upload your own, or choose the background in the `Assets` folder.
-- - Music: The music for the combat stages. You can upload your own, or choose the background in the `Assets` folder.
-- - Boss Music: The music for the last stage (or any stage marked as the boss). You can upload your own, or choose the background in the `Assets` folder.
+- - Music: The music for the combat stages. You can upload your own, or choose one in the `Assets` folder.
+- - Boss Music: The music for the last stage (or any stage marked as the boss). You can upload your own, or choose one in the `Assets` folder.
 - Risk / Reward
 - - Difficult: A number representing the difficulty of the stages. Doesn't do anything (yet)
 - - Xp: The amount of XP to award on completion.
@@ -53,7 +53,7 @@ We need to design our stages. This must match the number of stages specified abo
 
 ![Creating a stage](https://github.com/aMytho/brave-frontier-godot/assets/58316242/b3108523-3b82-4509-83ae-108f05f8a0bf)
 
-Save it in the `Stages` folder, and give it a name that is one number higher than the highest number. Technically, you can enter any name (even non-numbers), but we may use these as identifies similar to our unit system. If we make that decision, this will save you future work. My project has **many** stages, so I will enter 20. Once created, open the stage in the right inspector panel.
+Save it in the `Stages` folder, and give it a name that is one number higher than the highest number. Technically, you can enter any name (even non-numbers), but we may use these as identifiers similar to our unit system. If we make that decision, this will save you future work. My project has **many** stages, so I will enter 20. Once created, open the stage in the right inspector panel.
 
 ![Naming a stage](https://github.com/aMytho/brave-frontier-godot/assets/58316242/71989aea-0b37-4c8f-9798-ab17e33ff0e9)
 
