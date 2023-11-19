@@ -1,6 +1,6 @@
 # Animations (Extra Info)
 
-> If you haven't read the [basics of animations](), start there first!
+> If you haven't read the [basics of animations](https://github.com/aMytho/brave-frontier-godot/wiki/Unit-Animations), start there first!
 
 There are a few extra things you may want for your animations. One of them is a custom travel animation. 
 
