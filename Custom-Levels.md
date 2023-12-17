@@ -31,7 +31,6 @@ Every field needs to be filled in for the zone to load properly. Failing to do s
 - General
 - - Name: The name of the zone. This is displayed on the dungeon screen.
 - - Description: The description of the zone.
-- - Stages: An integer value representing the amount of stages. For this tutorial, enter 3.
 - - Energy: How much energy it costs to attempt this zone.
 - - Stages: The stages of the zone. Leave blank for now.
 - - Is Visible: Check this box so it will appear in the level selector.
