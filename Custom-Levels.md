@@ -34,6 +34,7 @@ Every field needs to be filled in for the zone to load properly. Failing to do s
 - - Energy: How much energy it costs to attempt this zone.
 - - Stages: The stages of the zone. Leave blank for now.
 - - Is Visible: Check this box so it will appear in the level selector.
+- - Require Past Completion: If true, this level will only appear in the level selector if the previous stage is completed. The order is determined by the dungeon that is housing this zone. This overrides the `is_visible` property.
 - Assets
 - - BG: This is the background of the stage. You can upload your own, or choose the background in the `Assets` folder.
 - - Music: The music for the combat stages. You can upload your own, or choose one in the `Assets` folder.
