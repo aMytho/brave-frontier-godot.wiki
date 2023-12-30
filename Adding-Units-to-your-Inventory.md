@@ -15,7 +15,7 @@ This menu will display all of the units that are marked as "playable". They will
 
 
 Click on a unit to add them to your inventory. No message will be shown, but if you navigate to your "View Units" page, you will see the result.
-If you want to add units to this page, you can do so by editing the `playable_units` array. Add the Unit ID of the new unit.
+If you want to add units to this page, you can do so by editing the `playable_units` array in the `add_units` scene. Add the Unit ID of the new unit.
 
 ![image](https://github.com/aMytho/brave-frontier-godot/assets/58316242/1f1d6f10-f999-4e7c-b23c-3577db6d8d0e)
 
