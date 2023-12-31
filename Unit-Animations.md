@@ -196,4 +196,4 @@ At this point, the unit should be playable. Don't be discouraged if you are stil
 
 https://github.com/aMytho/brave-frontier-godot/assets/58316242/eb10c477-c132-4e2c-a88b-bbd5dce4cc60
 
-Note: The above video had some extra tricks covered in the [next section](). If you've made it this far, take a break! This is a ton of information to work through.
+Note: The above video had some extra tricks covered in the [next section](https://github.com/aMytho/brave-frontier-godot/wiki/Animations-(Extra-Info)). If you've made it this far, take a break! This is a ton of information to work through.
