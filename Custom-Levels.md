@@ -27,14 +27,15 @@ This should open the zone editor in the right panel. If this doesn't happen, dou
 
 ## Editing A Zone
 Every field needs to be filled in for the zone to load properly. Failing to do so will cause a crash. Below lists the requirements for each field.
-- ID: A unique number representing the scene. At the moment, we don't use these. However, for future use cases choose a unique number. 100 will work fine.
+- ID: A unique number representing the scene. This should be unique across the project! 100 will work fine.
 - General
 - - Name: The name of the zone. This is displayed on the dungeon screen.
 - - Description: The description of the zone.
 - - Energy: How much energy it costs to attempt this zone.
 - - Stages: The stages of the zone. Leave blank for now.
-- - Is Visible: Check this box so it will appear in the level selector.
-- - Require Past Completion: If true, this level will only appear in the level selector if the previous stage is completed. The order is determined by the dungeon that is housing this zone. This overrides the `is_visible` property.
+- - Can Be Visible: If false, this level will never show up in the level selector. **Set it to true**.
+- - Require Past Completion: If true, this level will only appear in the level selector if the previous stage is completed. The order is determined by the dungeon that is housing this zone.
+- - Is Complete: A boolean value that is modified by the engine automatically. This should always be false. However, you may want to set it to true if you are needing to test a specific level after it. *Note that the engine will modify this value when the level selector is running. The resource in the godot project files will always show as not complete, **even if you have completed it**.*
 - Assets
 - - BG: This is the background of the stage. You can upload your own, or choose the background in the `Assets` folder.
 - - Music: The music for the combat stages. You can upload your own, or choose one in the `Assets` folder.
