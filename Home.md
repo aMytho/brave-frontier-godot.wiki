@@ -24,3 +24,7 @@ Create custom animations for the unit.
 ### Add the Unit to Your Squad
 All the hard work has paid off, use your new unit!
 [Add Unit To Party](https://github.com/aMytho/brave-frontier-godot/wiki/Adding-Units-to-your-Inventory)
+
+## Adding Translations
+Translate your project to other languages.
+[Translations](https://github.com/aMytho/brave-frontier-godot/wiki/Translations)
